@@ -96,3 +96,11 @@ For every problem, I aim to:
 I believe that becoming a better programmer requires more than memorising solutions.
 
 Every problem is an opportunity to improve logical thinking, understand programming concepts, learn from mistakes, and become a more independent problem solver
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2469-convert-the-temperature](https://github.com/Mann-1711/LEETCODE-PRACTICE/tree/main/2469-convert-the-temperature/) | Easy |
+<!---LeetCode Topics End-->
