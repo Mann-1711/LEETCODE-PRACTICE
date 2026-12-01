@@ -112,4 +112,12 @@ Every problem is an opportunity to improve logical thinking, understand programm
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0412-fizz-buzz](https://github.com/Mann-1711/LEETCODE-PRACTICE/tree/main/0412-fizz-buzz/) | Easy |
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1480-running-sum-of-1d-array](https://github.com/Mann-1711/LEETCODE-PRACTICE/tree/main/1480-running-sum-of-1d-array/) | Easy |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1480-running-sum-of-1d-array](https://github.com/Mann-1711/LEETCODE-PRACTICE/tree/main/1480-running-sum-of-1d-array/) | Easy |
 <!---LeetCode Topics End-->
