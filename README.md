@@ -102,5 +102,14 @@ Every problem is an opportunity to improve logical thinking, understand programm
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0412-fizz-buzz](https://github.com/Mann-1711/LEETCODE-PRACTICE/tree/main/0412-fizz-buzz/) | Easy |
 | [2469-convert-the-temperature](https://github.com/Mann-1711/LEETCODE-PRACTICE/tree/main/2469-convert-the-temperature/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0412-fizz-buzz](https://github.com/Mann-1711/LEETCODE-PRACTICE/tree/main/0412-fizz-buzz/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0412-fizz-buzz](https://github.com/Mann-1711/LEETCODE-PRACTICE/tree/main/0412-fizz-buzz/) | Easy |
 <!---LeetCode Topics End-->
