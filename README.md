@@ -115,6 +115,7 @@ Every problem is an opportunity to improve logical thinking, understand programm
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Mann-1711/LEETCODE-PRACTICE/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/Mann-1711/LEETCODE-PRACTICE/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/Mann-1711/LEETCODE-PRACTICE/tree/main/1672-richest-customer-wealth/) | Easy |
 ## Prefix Sum
@@ -125,4 +126,16 @@ Every problem is an opportunity to improve logical thinking, understand programm
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1672-richest-customer-wealth](https://github.com/Mann-1711/LEETCODE-PRACTICE/tree/main/1672-richest-customer-wealth/) | Easy |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Mann-1711/LEETCODE-PRACTICE/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Mann-1711/LEETCODE-PRACTICE/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
+## Counting Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Mann-1711/LEETCODE-PRACTICE/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 <!---LeetCode Topics End-->
