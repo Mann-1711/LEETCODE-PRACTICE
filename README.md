@@ -34,41 +34,51 @@ My goal is not simply to solve problems but to understand the logic behind them 
 
 | # | Problem | Status |
 |---|---|---|
-| 2235 | [Add Two Integers](https://leetcode.com/problems/add-two-integers/) | 🔄 In Progress |
-| 2469 | [Convert the Temperature](https://leetcode.com/problems/convert-the-temperature/) | ⬜ Not Started |
-| 412 | [Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) | ⬜ Not Started |
-| 1480 | [Running Sum of 1D Array](https://leetcode.com/problems/running-sum-of-1d-array/) | ⬜ Not Started |
-| 1672 | [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) | ⬜ Not Started |
-| 1365 | [How Many Numbers Are Smaller Than the Current Number](https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/) | ⬜ Not Started |
-| 1295 | [Find Numbers with Even Number of Digits](https://leetcode.com/problems/find-numbers-with-even-number-of-digits/) | ⬜ Not Started |
-| 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | ⬜ Not Started |
-| 1512 | [Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/) | ⬜ Not Started |
-| 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | ⬜ Not Started |
-| 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | ⬜ Not Started |
-| 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | ⬜ Not Started |
-| 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | ⬜ Not Started |
-| 268 | [Missing Number](https://leetcode.com/problems/missing-number/) | ⬜ Not Started |
+| 2235 | [Add Two Integers](https://leetcode.com/problems/add-two-integers/) | ✅ Completed |
+| 2469 | [Convert the Temperature](https://leetcode.com/problems/convert-the-temperature/) | ✅ Completed |
+| 412 | [Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) | ✅ Completed |
+| 1480 | [Running Sum of 1D Array](https://leetcode.com/problems/running-sum-of-1d-array/) | ✅ Completed |
+| 1672 | [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) | ✅ Completed |
+| 1365 | [How Many Numbers Are Smaller Than the Current Number](https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/) | ✅ Completed |
+| 1295 | [Find Numbers with Even Number of Digits](https://leetcode.com/problems/find-numbers-with-even-number-of-digits/) | ✅ Completed |
+| 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | ✅ Completed |
+| 1512 | [Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/) | ✅ Completed |
+| 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | ✅ Completed |
+| 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | ✅ Completed |
+| 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | ✅ Completed |
+| 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | ✅ Completed |
+| 268 | [Missing Number](https://leetcode.com/problems/missing-number/) | ✅ Completed |
 
 ### Medium Problems
 
 | # | Problem | Status |
 |---|---|---|
-| 15 | [3Sum](https://leetcode.com/problems/3sum/) | ⬜ Not Started |
-| 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | ⬜ Not Started |
+| 15 | [3Sum](https://leetcode.com/problems/3sum/) | ✅ Completed |
+| 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | ✅ Completed |
 
 ## Concepts Being Practised
 
+### C Programming Fundamentals
 - Variables and data types
-- Operators and conditional statements
+- Operators and expressions
+- Conditional statements
 - Loops and nested loops
 - Functions and return values
 - Arrays and 2D arrays
 - Strings and character handling
+- Pointers
+- Dynamic memory allocation
+
+### Problem-Solving Techniques
+- Mathematical problem-solving
+- Array traversal
 - Searching and sorting
+- Hash tables
 - Two-pointer technique
 - Prefix and suffix techniques
-- Time and space complexity
-- Pointers and dynamic memory allocation
+- Simulation
+- Counting techniques
+- Time and space complexity analysis
 
 ## My Problem-Solving Approach
 
@@ -82,62 +92,4 @@ For every problem, I aim to:
 6. Analyse time and space complexity.
 7. Review and improve my approach.
 
-## Progress Summary
-
-| Category | Total |
-|---|---:|
-| Easy | 14 |
-| Medium | 2 |
-| Hard | 0 |
-| **Total** | **16** |
-
-## Learning Philosophy
-
-I believe that becoming a better programmer requires more than memorising solutions.
-
-Every problem is an opportunity to improve logical thinking, understand programming concepts, learn from mistakes, and become a more independent problem solver
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Math
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0412-fizz-buzz](https://github.com/Mann-1711/LEETCODE-PRACTICE/tree/main/0412-fizz-buzz/) | Easy |
-| [1295-find-numbers-with-even-number-of-digits](https://github.com/Mann-1711/LEETCODE-PRACTICE/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
-| [2469-convert-the-temperature](https://github.com/Mann-1711/LEETCODE-PRACTICE/tree/main/2469-convert-the-temperature/) | Easy |
-## String
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0412-fizz-buzz](https://github.com/Mann-1711/LEETCODE-PRACTICE/tree/main/0412-fizz-buzz/) | Easy |
-## Simulation
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0412-fizz-buzz](https://github.com/Mann-1711/LEETCODE-PRACTICE/tree/main/0412-fizz-buzz/) | Easy |
-## Array
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [1295-find-numbers-with-even-number-of-digits](https://github.com/Mann-1711/LEETCODE-PRACTICE/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
-| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Mann-1711/LEETCODE-PRACTICE/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
-| [1480-running-sum-of-1d-array](https://github.com/Mann-1711/LEETCODE-PRACTICE/tree/main/1480-running-sum-of-1d-array/) | Easy |
-| [1672-richest-customer-wealth](https://github.com/Mann-1711/LEETCODE-PRACTICE/tree/main/1672-richest-customer-wealth/) | Easy |
-## Prefix Sum
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [1480-running-sum-of-1d-array](https://github.com/Mann-1711/LEETCODE-PRACTICE/tree/main/1480-running-sum-of-1d-array/) | Easy |
-## Matrix
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [1672-richest-customer-wealth](https://github.com/Mann-1711/LEETCODE-PRACTICE/tree/main/1672-richest-customer-wealth/) | Easy |
-## Hash Table
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Mann-1711/LEETCODE-PRACTICE/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
-## Sorting
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Mann-1711/LEETCODE-PRACTICE/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
-## Counting Sort
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Mann-1711/LEETCODE-PRACTICE/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
-<!---LeetCode Topics End-->
+## Progress
